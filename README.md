@@ -1,5 +1,7 @@
 # do-design
 
+> **Moved & archived:** This skill now lives in [diononline-un/skills](https://github.com/diononline-un/skills) ([`skills/do-design`](https://github.com/diononline-un/skills/tree/main/skills/do-design), docs: [`docs/do-design.md`](https://github.com/diononline-un/skills/blob/main/docs/do-design.md)).
+
 Design work with a **guardrail**: five commands, a lazy-loaded rulebook, a scoring
 system, and scripts for everything measurable, so the model spends its context on
 judgment instead of on reading CSS, counting contrast ratios or guessing what customers
